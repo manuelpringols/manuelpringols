@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="56" viewBox="0 0 640 56">
 <defs><clipPath id="c"><rect x="94.6" y="0" width="0" height="56"><animate attributeName="width" dur="9s" repeatCount="indefinite" keyTimes="0;0.28;0.86;0.97;1" values="0;413.2;413.2;0;0"/></rect></clipPath></defs>
-<text x="107.6" y="35" textLength="409.2" lengthAdjust="spacing" font-family="'Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="22" font-weight="600" fill="#A78BFA" clip-path="url(#c)" xml:space="preserve">Costruisco cose che funzionano </text>
-<g transform="translate(500.6,40)" opacity="0">
+<text x="104.1" y="35" textLength="409.2" lengthAdjust="spacing" font-family="'Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="22" font-weight="600" fill="#A78BFA" clip-path="url(#c)" xml:space="preserve">Costruisco cose che funzionano </text>
+<g transform="translate(507.6,40)" opacity="0">
   <animate attributeName="opacity" dur="9s" repeatCount="indefinite" keyTimes="0;0.32;0.33;0.86;0.90;1" values="0;0;1;1;0;0"/>
   <g transform="rotate(-16) skewX(-14)"><g><animateTransform attributeName="transform" type="scale" dur="9s" repeatCount="indefinite" keyTimes="0;0.32;0.36;0.40;1" values="0;0;1.6;1;1"/>
   <g><animateTransform attributeName="transform" type="translate" dur="9s" repeatCount="indefinite" keyTimes="0;0.52;0.54;0.56;0.58;0.60;1" values="0 0;0 0;-3 0;3 0;-2 0;0 0;0 0"/>
