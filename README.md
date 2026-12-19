@@ -38,10 +38,6 @@ const io = {
 };
 ```
 
-- Sto lavorando a **System-Ai-Control** e a tool con AI locale (Ollama + MCP)
-- Sto imparando **AI agentiche e MCP**
-- Chiedimi di **Java, Spring e automazione**
-- Fun fact: il mio setup gira anche con AI **in locale su un MacBook**
 
 > Vuoi sapere tutto di me? Il mio **curriculum interattivo** è qui: **[Apri il curriculum](https://manuelpringols.github.io/SitoCurriculumV2/)**
 
