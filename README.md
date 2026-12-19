@@ -35,8 +35,6 @@ const io = {
   ruolo: "Full-stack Developer",
   base: "Italia",
   interessi: ["Backend Java", "Web & Mobile", "AI locale", "Automazione"],
-  staStudiando: "Qualcosa di nuovo ogni settimana",
-  motto: "Fatto è meglio di perfetto.",
 };
 ```
 
