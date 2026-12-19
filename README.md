@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header" width="100%" alt="header"/>
 
 <a href="https://github.com/manuelpringols">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Costruisco+cose+che+funzionano;Imparo+qualcosa+di+nuovo+ogni+giorno;Trasformo+idee+in+codice" alt="Typing SVG" />
+  <img src="assets/typing.svg" alt="Costruisco cose che funzionano" width="640" />
 </a>
 
 <br/><br/>
