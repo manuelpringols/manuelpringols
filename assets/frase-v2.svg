@@ -3,12 +3,13 @@
 <text x="98.6" y="35" textLength="409.2" lengthAdjust="spacing" font-family="'Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="22" font-weight="600" fill="#A78BFA" clip-path="url(#c)" xml:space="preserve">Costruisco cose che funzionano </text>
 <g transform="translate(524.6,41)" opacity="0">
   <animate attributeName="opacity" dur="9s" repeatCount="indefinite" keyTimes="0;0.32;0.33;0.86;0.90;1" values="0;0;1;1;0;0"/>
-  <g><animateTransform attributeName="transform" type="scale" dur="9s" repeatCount="indefinite" keyTimes="0;0.32;0.36;0.40;1" values="0;0;1.6;1;1"/>
+  <g transform="rotate(-16) skewX(-14)"><g><animateTransform attributeName="transform" type="scale" dur="9s" repeatCount="indefinite" keyTimes="0;0.32;0.36;0.40;1" values="0;0;1.6;1;1"/>
   <g><animateTransform attributeName="transform" type="translate" dur="9s" repeatCount="indefinite" keyTimes="0;0.52;0.54;0.56;0.58;0.60;1" values="0 0;0 0;-3 0;3 0;-2 0;0 0;0 0"/>
     <text x="0" y="0" text-anchor="middle" textLength="33.6" lengthAdjust="spacing" font-family="'Fira Code','SFMono-Regular',Consolas,'Courier New',monospace" font-size="14" font-weight="700" fill="#F43F5E">male</text>
     <line x1="-19.8" y1="-4" x2="-19.8" y2="-4" stroke="#F43F5E" stroke-width="2" stroke-linecap="round">
       <animate attributeName="x2" dur="9s" repeatCount="indefinite" keyTimes="0;0.42;0.52;1" values="-19.8;-19.8;19.8;19.8"/>
     </line>
   </g></g>
+</g>
 </g>
 </svg>
