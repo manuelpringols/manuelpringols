@@ -1,22 +1,22 @@
 <!-- ============ HEADER ============ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Ciao,%20sono%20Manuel%20Pringols&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-stack%20Developer%20%E2%80%A2%20Creator%20%E2%80%A2%20Sempre%20in%20costruzione&descAlignY=60&descSize=18" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header" width="100%" alt="header"/>
 
 <a href="https://github.com/manuelpringols">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Costruisco+cose+che+funzionano+%F0%9F%9A%80;Imparo+qualcosa+di+nuovo+ogni+giorno+%F0%9F%93%9A;Trasformo+idee+in+codice+%E2%9A%A1" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Costruisco+cose+che+funzionano;Imparo+qualcosa+di+nuovo+ogni+giorno;Trasformo+idee+in+codice" alt="Typing SVG" />
 </a>
 
 <br/><br/>
 
 <a href="https://manuelpringols.github.io/SitoCurriculumV2/">
-  <img src="https://img.shields.io/badge/%F0%9F%93%84%20Il%20mio%20Curriculum-Apri%20il%20sito-7C3AED?style=for-the-badge&logoColor=white" alt="Curriculum"/>
+  <img src="https://img.shields.io/badge/Il%20mio%20Curriculum-Apri%20il%20sito-7C3AED?style=for-the-badge&logoColor=white" alt="Curriculum"/>
 </a>
 <a href="https://github.com/manuelpringols?tab=repositories">
-  <img src="https://img.shields.io/badge/%F0%9F%93%82%20Progetti-Repository-0EA5E9?style=for-the-badge" alt="Progetti"/>
+  <img src="https://img.shields.io/badge/Progetti-Repository-0EA5E9?style=for-the-badge" alt="Progetti"/>
 </a>
 <a href="mailto:manuelpringols@gmail.com">
-  <img src="https://img.shields.io/badge/%E2%9C%89%EF%B8%8F%20Contattami-Email-EC4899?style=for-the-badge" alt="Email"/>
+  <img src="https://img.shields.io/badge/Contattami-Email-EC4899?style=for-the-badge" alt="Email"/>
 </a>
 
 <br/><br/>
@@ -27,29 +27,29 @@
 
 ---
 
-## 👋 Chi sono
+## Chi sono
 
 ```js
 const io = {
   nome: "Manuel Pringols",
   ruolo: "Full-stack Developer",
-  base: "Italia 🇮🇹",
+  base: "Italia",
   interessi: ["Backend Java", "Web & Mobile", "AI locale", "Automazione"],
   staStudiando: "Qualcosa di nuovo ogni settimana",
   motto: "Fatto è meglio di perfetto.",
 };
 ```
 
-- 🔭 Sto lavorando a **System-Ai-Control** e a tool con AI locale (Ollama + MCP)
-- 🌱 Sto imparando **AI agentiche e MCP**
-- 💬 Chiedimi di **Java, Spring e automazione**
-- ⚡ Fun fact: il mio setup gira anche con AI **in locale su un MacBook**
+- Sto lavorando a **System-Ai-Control** e a tool con AI locale (Ollama + MCP)
+- Sto imparando **AI agentiche e MCP**
+- Chiedimi di **Java, Spring e automazione**
+- Fun fact: il mio setup gira anche con AI **in locale su un MacBook**
 
-> 📄 Vuoi sapere tutto di me? Il mio **curriculum interattivo** è qui: **[Apri il curriculum](https://manuelpringols.github.io/SitoCurriculumV2/)**
+> Vuoi sapere tutto di me? Il mio **curriculum interattivo** è qui: **[Apri il curriculum](https://manuelpringols.github.io/SitoCurriculumV2/)**
 
 ---
 
-## 🛠️ Stack & Tecnologie
+## Stack & Tecnologie
 
 <div align="center">
 
@@ -74,7 +74,7 @@ const io = {
 
 ---
 
-## 📊 Statistiche GitHub
+## Statistiche GitHub
 
 <div align="center">
 
@@ -93,13 +93,13 @@ const io = {
 
 ---
 
-## 🚀 Progetti in evidenza
+## Progetti in evidenza
 
 <table>
   <tr>
     <td width="50%" valign="top">
 
-### 🧠 System-Ai-Control
+### System-Ai-Control
 Progetto ambizioso di controllo di sistema con AI.
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
@@ -109,7 +109,7 @@ Progetto ambizioso di controllo di sistema con AI.
 </td>
     <td width="50%" valign="top">
 
-### 📄 SitoCurriculumV2
+### SitoCurriculumV2
 Il mio curriculum online, pubblicato con GitHub Pages.
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -121,7 +121,7 @@ Il mio curriculum online, pubblicato con GitHub Pages.
   <tr>
     <td width="50%" valign="top">
 
-### 🔐 SpringSecurity
+### SpringSecurity
 Sperimentazioni di autenticazione e sicurezza con Spring.
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
@@ -131,7 +131,7 @@ Sperimentazioni di autenticazione e sicurezza con Spring.
 </td>
     <td width="50%" valign="top">
 
-### 🛠️ scripts
+### scripts
 Setup e configurazione automatica di zsh e zshrc.
 
 ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
@@ -144,7 +144,7 @@ Setup e configurazione automatica di zsh e zshrc.
 
 ---
 
-## 🏆 Trofei
+## Trofei
 
 <div align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=manuelpringols&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=10" alt="trophies"/>
@@ -152,7 +152,7 @@ Setup e configurazione automatica di zsh e zshrc.
 
 ---
 
-## 🤝 Restiamo in contatto
+## Restiamo in contatto
 
 <div align="center">
 
@@ -161,8 +161,7 @@ Setup e configurazione automatica di zsh e zshrc.
 
 <br/><br/>
 
-*"Il codice migliore è quello che risolve un problema vero."* ✨
-
+*"Il codice migliore è quello che risolve un problema vero."* 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="footer"/>
 
 </div>
