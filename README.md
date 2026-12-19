@@ -89,52 +89,13 @@ const io = {
 
 ## Progetti in evidenza
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
+### marmitta
 
-### System-Ai-Control
-Progetto ambizioso di controllo di sistema con AI.
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-
-[**Vai al repo →**](https://github.com/manuelpringols/System-Ai-Control)
-
-</td>
-    <td width="50%" valign="top">
-
-### SitoCurriculumV2
-Il mio curriculum online, pubblicato con GitHub Pages.
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-[**Vai al repo →**](https://github.com/manuelpringols/SitoCurriculumV2)
-
-</td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-
-### SpringSecurity
-Sperimentazioni di autenticazione e sicurezza con Spring.
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-
-[**Vai al repo →**](https://github.com/manuelpringols/SpringSecurity)
-
-</td>
-    <td width="50%" valign="top">
-
-### scripts
-Setup e configurazione automatica di zsh e zshrc.
+Launcher di script Bash remoti con navigazione interattiva, autenticazione Bitwarden e integrazione GitHub.
 
 ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
-[**Vai al repo →**](https://github.com/manuelpringols/scripts)
-
-</td>
-  </tr>
-</table>
+[**Vai al repo**](https://github.com/manuelpringols/marmitta)
 
 ---
 
