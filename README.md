@@ -4,7 +4,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header" width="100%" alt="header"/>
 
 <a href="https://github.com/manuelpringols">
-  <img src="assets/frase-v3.svg" alt="Costruisco cose che funzionano" width="640" />
+  <img src="assets/frase-v4.svg" alt="Costruisco cose che funzionano" width="640" />
 </a>
 
 <br/><br/>
