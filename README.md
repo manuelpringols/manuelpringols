@@ -96,3 +96,13 @@ Launcher di script Bash remoti con navigazione interattiva, autenticazione Bitwa
 ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
 [**Vai al repo**](https://github.com/manuelpringols/marmitta)
+
+### Giolio
+
+Portfolio a pagina singola, pensato come esercizio di stile: disegni che si scompongono in schegge al tocco, fogli che si stropicciano e si distendono mentre scorri, tema chiaro e scuro. HTML, CSS e JavaScript puro, senza librerie.
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+[**Apri il sito**](https://manuelpringols.github.io/giolio-v2/) · [**Vai al repo**](https://github.com/manuelpringols/giolio-v2)
