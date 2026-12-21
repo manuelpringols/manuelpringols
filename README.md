@@ -96,27 +96,3 @@ Launcher di script Bash remoti con navigazione interattiva, autenticazione Bitwa
 ![Shell](https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
 [**Vai al repo**](https://github.com/manuelpringols/marmitta)
-
----
-
-## Trofei
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=manuelpringols&theme=radical&no-frame=true&no-bg=true&column=7&margin-w=10" alt="trophies"/>
-</div>
-
----
-
-## Restiamo in contatto
-
-<div align="center">
-
-<a href="https://manuelpringols.github.io/SitoCurriculumV2/"><img src="https://img.shields.io/badge/Curriculum-7C3AED?style=for-the-badge&logo=githubpages&logoColor=white" alt="CV"/></a>
-<a href="mailto:manuelpringols@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-
-<br/><br/>
-
-*"Il codice migliore è quello che risolve un problema vero."* 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt="footer"/>
-
-</div>
