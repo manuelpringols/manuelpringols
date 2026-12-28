@@ -21,14 +21,10 @@
 
 <br/><br/>
 
-<!-- Anteprima del sito: ogni immagine porta al curriculum -->
+<!-- Anteprima del sito: l'immagine porta al curriculum -->
 <a href="https://manuelpringols.github.io/SitoCurriculumV2/">
   <img src="assets/sito-home.webp" width="840" alt="Il mio curriculum interattivo in 3D: clicca per aprirlo" title="Clicca per esplorare il mio curriculum"/>
 </a>
-
-<br/>
-
-<a href="https://manuelpringols.github.io/SitoCurriculumV2/"><img src="assets/sito-competenze.jpg" width="50%" alt="Competenze: apri il curriculum interattivo" title="Competenze"/></a>
 
 **[Esplora il mio curriculum in 3D: ogni pianeta è una sezione →](https://manuelpringols.github.io/SitoCurriculumV2/)**
 
