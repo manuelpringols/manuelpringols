@@ -12,6 +12,8 @@ Due o tre anni di studio serio, su manuali e corsi, mentre lavoravo alle macchin
 
 <a href="https://manuelpringols.github.io/giolio-v2/"><img src="assets/loghi/giolio.svg" height="50" alt="Giolio"></a>
 
+<a href="https://manuelpringols.github.io/giolio-v2/"><img src="assets/giolio/giolio-schegge.webp" width="49%" alt="La copertina di Giolio esplode in schegge e si ricompone"></a> <a href="https://manuelpringols.github.io/giolio-v2/"><img src="assets/giolio/giolio-carta.webp" width="49%" alt="Una pagina di Giolio si apre da un foglio accartocciato e si riaccartoccia"></a>
+
 <samp>Un portfolio che si stropiccia. <a href="https://manuelpringols.github.io/giolio-v2/">Toccalo</a> e va in schegge.</samp>
 
 <img src="assets/loghi/shooting.svg" height="88" alt="Shooting Oltresipario">
