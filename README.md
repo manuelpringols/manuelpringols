@@ -1,4 +1,4 @@
-<img src="assets/codec.svg" width="100%" alt="Chiamata codec sulla frequenza 140.85: costruisco cose che funzionano. Dietro, in rosso e sbarrato: male">
+<img src="assets/testata.svg" width="100%" alt="Un razzo retrò trasmette sulla frequenza 140.85, Yoshi tira fuori la lingua: costruisco cose che funzionano. Dietro, in rosso e sbarrato: male">
 
 Due o tre anni di studio serio, su manuali e corsi, mentre lavoravo alle macchine CNC. **Certificazione Oracle Java Foundations** per le basi. **Java e Spring Boot** sono la parte che so meglio: API REST, Spring Security con JWT, JPA e Hibernate, MySQL e PostgreSQL. **ServiceNow** è il lavoro di tutti i giorni. Lato front-end **Angular**, TypeScript, Ionic e Capacitor per il mobile, Firebase, poi JavaScript puro, HTML, CSS, Three.js e shader GLSL. Sotto c'è **Linux**, Arch e Ubuntu: Bash, Docker, Nginx, VPS, firewall, WireGuard. **Python** per automazione, OCR e scansioni di rete. Generazione di immagini in locale, su CPU. Git, Maven, npm, LaTeX quando serve. Adesso la **sicurezza**: reti, pentest, eJPT in preparazione. Tutto quello che non è lavoro è esercizio di stile, per dimostrare che so. Continuo a farne.
 
