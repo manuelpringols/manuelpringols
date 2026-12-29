@@ -6,15 +6,19 @@ Due o tre anni di studio serio, su manuali e corsi, mentre lavoravo alle macchin
 
 <a href="https://manuelpringols.github.io/SitoCurriculumV2/"><img src="assets/loghi/curriculum.svg" height="50" alt="Curriculum"></a>
 
+<samp><a href="https://manuelpringols.github.io/SitoCurriculumV2/">In 3D</a>, perché in PDF ce l'hanno tutti.</samp>
+
 <a href="https://manuelpringols.github.io/SitoCurriculumV2/"><img src="assets/sito-home.webp" width="100%" alt="Il mio curriculum in 3D: un sistema solare dove ogni pianeta è una sezione"></a>
 
-<samp><a href="https://manuelpringols.github.io/SitoCurriculumV2/">In 3D</a>, perché in PDF ce l'hanno tutti.</samp>
+
 
 <a href="https://manuelpringols.github.io/giolio-v2/"><img src="assets/loghi/giolio.svg" height="50" alt="Giolio"></a>
 
+<samp>Un portfolio che si stropiccia. <a href="https://manuelpringols.github.io/giolio-v2/">Toccalo</a> e va in schegge.</samp>
+
 <a href="https://manuelpringols.github.io/giolio-v2/"><img src="assets/giolio/giolio-schegge.webp" width="49%" alt="La copertina di Giolio esplode in schegge e si ricompone"></a> <a href="https://manuelpringols.github.io/giolio-v2/"><img src="assets/giolio/giolio-carta.webp" width="49%" alt="Una pagina di Giolio si apre da un foglio accartocciato e si riaccartoccia"></a>
 
-<samp>Un portfolio che si stropiccia. <a href="https://manuelpringols.github.io/giolio-v2/">Toccalo</a> e va in schegge.</samp>
+
 
 <img src="assets/loghi/shooting.svg" height="88" alt="Shooting Oltresipario">
 
@@ -60,12 +64,24 @@ Si apre <samp>localhost:8765/?live</samp> e si guarda. Un agente fatto apposta, 
 
 <samp>Registrato dal vivo: qui Claude disegna un Mammone da zero, monta la piazza e ce lo mette dentro (è tutto d'esempio: questa scena nel gioco non c'è).</samp>
 
+<img src="assets/loghi/immaginari.svg" height="50" alt="Immaginari">
+
+<samp><b>Lo zombie slayer degli asset.</b></samp>
+
+Una **VPS netcup** senza scheda video che macina immagini da sola. Dentro c'è **Stable Diffusion** su CPU: circa 4 minuti l'una, zero API a pagamento. Il prompt si monta a pezzi, soggetto, variante, inquadratura e stile, poi il risultato diventa pixel art con i colori del gioco. Adesso lavora per Shooting. Per un altro gioco si cambia la configurazione.
+
+Io apro la pagina e decido. <samp><b>Tieni</b></samp> la salva, <samp><b>Scarta</b></samp> la butta, <samp><b>Sprite Maker</b></samp> la manda all'editor: da lì si importa già alla misura giusta e si mette nel livello.
+
+<img src="assets/giochi/immaginari-galleria.webp" width="100%" alt="La galleria di Immaginari: ogni immagine generata ha accanto la versione in pixel art e i pulsanti Tieni, Sprite Maker e Scarta">
+
 <img src="assets/loghi/local-ai.svg" height="50" alt="Local AI">
 
 <samp><b>Per conto mio, un modello che gira in casa.</b></samp>
 
 Sta su Ollama e a volte fa da server MCP a Claude. Lui si prende i riassunti, i log e la ricerca nei documenti, Claude ragiona e decide. Così non si spreca contesto e i dati privati restano in casa.
 
-<samp><b>Abbiamo progetti grossi e sogni più grossi. Quando c'è da stare sul pezzo, ci stiamo.</b></samp>
+<b>Abbiamo progetti grossi e sogni ancora più grossi.</b><pre><i>Costruire il futuro, tenere vivo il passato.</i>[^1]</pre>
 
 Per proposte di lavoro: [manuelpringols@gmail.com](mailto:manuelpringols@gmail.com).
+
+[^1]: Snake, *Metal Gear Solid 2*.
